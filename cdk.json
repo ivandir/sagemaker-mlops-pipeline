@@ -1,0 +1,6 @@
+{
+  "app": "python app.py",
+  "watch": {
+    "include": ["app.py", "src/sagemaker_mlops/infra_stack.py"]
+  }
+}

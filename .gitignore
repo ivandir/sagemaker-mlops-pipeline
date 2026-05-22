@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# CDK
+cdk.out/
+.cdk.staging/
+cdk.context.json
+
+# SageMaker / data
+*.tar.gz
+*.joblib
+/data/
+/model/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
